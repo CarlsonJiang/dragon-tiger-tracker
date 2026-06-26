@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+reports/
+snapshots/
+.runtime/
+node_modules/
+dist/
+build/
+.vercel/
+*.log
+.DS_Store
+.env.local
+.env.*.local

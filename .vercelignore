@@ -1,0 +1,12 @@
+tests/
+sample_data/
+docs/
+.trae/
+.github/
+dragon_tiger_tracker.egg-info/
+__pycache__/
+*.pyc
+data/
+reports/
+snapshots/
+.runtime/
